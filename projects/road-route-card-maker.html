@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="How to plan, check, print and export truck route cards with Road Route Card Maker.">
+    <meta name="theme-color" content="#101412">
+    <title>Road Route Card Maker — SWight-UK</title>
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../theme.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="../index.html" aria-label="SWight-UK home">SW<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#projects">Projects</a>
+        <a href="../how-i-build.html">How I build</a>
+        <a href="../notes/index.html">Notes</a>
+        <a class="nav-link" href="https://github.com/SWight-UK">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main class="page" id="top">
+      <p class="eyebrow">JavaScript + React · runs in your browser</p>
+      <h1>Road Route Card Maker</h1>
+      <p class="lead">
+        Plan a route on OpenStreetMap, then turn it into an editable, printable
+        truck route card with GPX export for ATAK.
+      </p>
+      <a class="button" href="https://swight-uk.github.io/RoadRouteCardMaker/">Open the app <span aria-hidden="true">↗</span></a>
+      <a class="button" href="https://github.com/SWight-UK/RoadRouteCardMaker">Source on GitHub <span aria-hidden="true">↗</span></a>
+
+      <div class="callout">
+        <p>
+          <strong>A planning aid, not an approved operational tool.</strong> Map
+          data, routing and restriction checks can be incomplete or wrong.
+          Verify the route, grid references, vehicle limits, road conditions and
+          access before travelling. A clear result is not clearance.
+        </p>
+      </div>
+
+      <figure>
+        <img src="../assets/route-card-planner.png" width="828" height="560"
+             alt="Map showing a planned route from Old Sarum via Salisbury Cathedral to Stonehenge">
+        <figcaption>A sample route between three public landmarks. Map data © OpenStreetMap contributors.</figcaption>
+      </figure>
+
+      <h2>How to use it</h2>
+      <ol>
+        <li><strong>Add waypoints.</strong> Click the map or search for a place. Drag markers to adjust them, and rename or reorder them in the Waypoints panel.</li>
+        <li><strong>Describe the vehicle.</strong> Choose a routing engine, location format and units, then enter height, width, length, weight, axle load and hazmat status.</li>
+        <li><strong>Plan route.</strong> Valhalla and OpenRouteService are truck-aware (OpenRouteService needs an API key). OSRM routes as a car and ignores vehicle dimensions.</li>
+        <li><strong>Check HGV restrictions.</strong> Matches appear on the map and in the card’s notes. They can include nearby features and do not guarantee coverage.</li>
+        <li><strong>Edit the card.</strong> Add, merge, split or remove rows, and record stop details. Planning again can replace your edits, and asks first.</li>
+        <li><strong>Print or export.</strong> Use Print / PDF and check the preview, or Export JSON to keep an editable copy.</li>
+      </ol>
+
+      <figure>
+        <a href="../assets/route-card-preview.png">
+          <img src="../assets/route-card-preview.png" width="1188" height="482" loading="lazy"
+               alt="Printable route card with journey details and a two-leg route table (open full size)">
+        </a>
+        <figcaption>The print preview for the sample route, with made-up driver and vehicle details. Select it to view full size.</figcaption>
+      </figure>
+
+      <h2>Civilian and military modes</h2>
+      <p>
+        New cards start in <strong>Civilian</strong> mode. <strong>Advanced /
+        military</strong> shows the full instruction set, including convoy fields
+        and a release point. Both use the same map, vehicle settings and export.
+        Switching keeps hidden values, and JSON backups include them.
+      </p>
+
+      <h2>GPX for ATAK</h2>
+      <p>
+        Choose <strong>Export GPX for ATAK</strong>, review the warnings and
+        download the file. ATAK joins points with straight lines, so include
+        junctions and bends if you want the road shape. The export has not been
+        verified on an ATAK device: check the points and order on yours before
+        relying on it.
+      </p>
+
+      <h2>Your data</h2>
+      <p>
+        A draft autosaves in your browser, which is not a backup. Map tiles,
+        searches, routing and restriction checks go to third-party services,
+        which receive locations and possibly vehicle details.
+      </p>
+      <p>
+        <strong>Sensitive routes:</strong> if a route is sensitive, such as a
+        military movement or high-value cargo, remember that this data goes to
+        third parties. Be aware of that before you plan it, or use fictional
+        data.
+      </p>
+    </main>
+
+    <footer class="site-footer">
+      <span>© 2026 SWight-UK</span>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+  </body>
+</html>

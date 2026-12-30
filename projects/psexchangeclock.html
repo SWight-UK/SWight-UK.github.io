@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="PSExchangeClock: a PowerShell dashboard for exchange hours, market data, news and a world map.">
+    <meta name="theme-color" content="#101412">
+    <title>PSExchangeClock — SWight-UK</title>
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../theme.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="../index.html" aria-label="SWight-UK home">SW<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#projects">Projects</a>
+        <a href="../how-i-build.html">How I build</a>
+        <a href="../notes/index.html">Notes</a>
+        <a class="nav-link" href="https://github.com/SWight-UK">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main class="page" id="top">
+      <p class="eyebrow">PowerShell 7 + WPF</p>
+      <h1>PSExchangeClock</h1>
+      <p class="lead">
+        A Windows desktop dashboard for watching global stock exchange hours,
+        free market data, financial news, delayed history and an infrastructure
+        map, built entirely in PowerShell.
+      </p>
+      <a class="button" href="https://github.com/SWight-UK/PSExchangeClock">View on GitHub <span aria-hidden="true">↗</span></a>
+
+      <div class="callout">
+        <p>
+          <strong>A hobby project, not a trading tool.</strong> Market values are
+          delayed or end-of-day data from free public sources. Don’t use them for
+          trading decisions.
+        </p>
+      </div>
+
+      <figure>
+        <img src="../assets/psec-dashboard.png" width="1424" height="861"
+          alt="Dashboard with an Earth at Night map, market news panel, countdown cards and world clocks">
+        <figcaption>The main dashboard</figcaption>
+      </figure>
+
+      <h2>What it does</h2>
+      <ul>
+        <li><strong>Countdown cards</strong> for 20 major exchanges, showing open, closing soon, closed, pre-market and holiday states. Holiday coverage is incomplete, so confirm times with the exchange.</li>
+        <li><strong>World map</strong> as a flat map or rotating globe, with overlays for markets, day and night, earthquakes, volcanoes, natural events, submarine cables, power plants and U.S. datacentres.</li>
+        <li><strong>Market data</strong>: news from 15 free feeds, ECB FX rates, crypto, indices, commodities and stock watchlists.</li>
+        <li><strong>Historical charts</strong> from 1 day to 5 years.</li>
+      </ul>
+
+      <figure>
+        <img src="../assets/psec-globe.png" width="1424" height="861" loading="lazy"
+          alt="Globe view of the map using the Vector Dark style">
+        <figcaption>Globe view</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/psec-history.png" width="1424" height="861" loading="lazy"
+          alt="Historical Data tab with a one-year EUR/USD chart">
+        <figcaption>Historical data</figcaption>
+      </figure>
+
+      <h2>Get started</h2>
+      <p>You need PowerShell 7 or later on Windows.</p>
+      <pre tabindex="0"><code>Install-Module PSExchangeClock -Scope CurrentUser
+Start-PSExchangeClock</code></pre>
+
+      <h3>Optional free API keys</h3>
+      <p>
+        Exchange hours, the map, news and ECB rates work without any keys. Free
+        keys from FRED, Alpha Vantage and CoinMarketCap unlock more data. Add
+        them on the Settings tab; they are stored in Windows Credential Manager
+        by default.
+      </p>
+
+      <h2>More</h2>
+      <p>
+        The <a href="https://github.com/SWight-UK/PSExchangeClock#readme">README</a>
+        has the full detail. The same map-driven interface led to
+        <a href="a-long-peace.html">A Long Peace</a>.
+      </p>
+    </main>
+
+    <footer class="site-footer">
+      <span>© 2026 SWight-UK</span>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Spec-driven development with GitHub Spec Kit and AI, using PSExchangeClock as the example.">
+    <meta name="theme-color" content="#101412">
+    <title>How I build — SWight-UK</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <script src="theme.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="index.html" aria-label="SWight-UK home">SW<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="index.html#about">About</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="how-i-build.html" aria-current="page">How I build</a>
+        <a href="notes/index.html">Notes</a>
+        <a class="nav-link" href="https://github.com/SWight-UK">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main class="page" id="top">
+      <p class="eyebrow">Spec-driven development</p>
+      <h1>How I build</h1>
+      <p class="lead">
+        On a lot of the projects I build with AI, I use
+        <a href="https://github.com/github/spec-kit">GitHub Spec Kit</a>: write
+        down what you want first, then build from that.
+      </p>
+
+      <h2>The flow</h2>
+      <ol>
+        <li><strong>Constitution:</strong> the principles every change has to respect.</li>
+        <li><strong>Specify:</strong> what to build and why, as user stories.</li>
+        <li><strong>Clarify:</strong> answer the open questions before they become guesses.</li>
+        <li><strong>Plan:</strong> the technical approach.</li>
+        <li><strong>Tasks:</strong> small, ordered steps.</li>
+        <li><strong>Implement:</strong> build, test and review.</li>
+      </ol>
+      <p>
+        The points to slow down are between the steps: reading the spec, answering
+        the clarifying questions and checking what was built against what was
+        asked. The AI drafts; the decisions stay with the person.
+      </p>
+
+      <h2>Example: PSExchangeClock</h2>
+      <p>
+        Its <a href="https://github.com/SWight-UK/PSExchangeClock/blob/HEAD/PSExchangeClock/.specify/memory/constitution.md">constitution</a>
+        sets five principles: incremental and maintainable change, informational
+        and reliable market data, open geospatial data and useful maps, an
+        accessible interface, and practical quality and security.
+      </p>
+      <p>Two specifications are public:</p>
+      <ul>
+        <li><a href="https://github.com/SWight-UK/PSExchangeClock/blob/HEAD/PSExchangeClock/specs/001-market-intelligence/spec.md">001: Global Market Intelligence Release</a></li>
+        <li><a href="https://github.com/SWight-UK/PSExchangeClock/blob/HEAD/PSExchangeClock/specs/002-market-map-dashboard/spec.md">002: Sustainable Global Market and Infrastructure Dashboard</a></li>
+      </ul>
+      <p>
+        The second refocused the project on useful existing features, free data,
+        reliability and what one maintainer can sustain.
+      </p>
+    </main>
+
+    <footer class="site-footer">
+      <span>© 2026 SWight-UK</span>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+  </body>
+</html>
