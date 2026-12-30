@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A Long Peace: a pausable grand-strategy game for PowerShell 7 and WPF.">
+    <meta name="theme-color" content="#101412">
+    <title>A Long Peace — SWight-UK</title>
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../theme.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="../index.html" aria-label="SWight-UK home">SW<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#projects">Projects</a>
+        <a href="../how-i-build.html">How I build</a>
+        <a href="../notes/index.html">Notes</a>
+        <a class="nav-link" href="https://github.com/SWight-UK">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main class="page" id="top">
+      <p class="eyebrow">A game · PowerShell 7 + WPF</p>
+      <h1>A Long Peace</h1>
+      <p class="lead">
+        It is 2026. The Soviet Union never fell, and the Cold War never really
+        ended; it just got old.
+      </p>
+      <a class="button" href="https://github.com/SWight-UK/ALongPeace">View on GitHub <span aria-hidden="true">↗</span></a>
+
+      <figure>
+        <img src="../assets/alp-map.png" width="1560" height="940"
+          alt="A Long Peace map showing country alignment on a globe">
+        <figcaption>The alignment map</figcaption>
+      </figure>
+
+      <h2>The idea</h2>
+      <p>
+        A real-time, pausable grand-strategy game in the spirit of <em>Balance of
+        Power</em>, <em>Crisis in the Kremlin</em> and <em>Shadow President</em>.
+        It grew out of the interface built for
+        <a href="psexchangeclock.html">PSExchangeClock</a>.
+      </p>
+      <p>
+        Lead one of eight powers and run the whole state. There is no fixed
+        victory: climb the rankings, hold your country together and keep world
+        tension below 100. At 100 the long peace ends in nuclear war.
+      </p>
+
+      <h2>Playable powers</h2>
+      <p>
+        Soviet Union, United States, United Kingdom, China, India, Eurozone
+        Union, Brazil and the Bandung Concord.
+      </p>
+
+      <h2>What you manage</h2>
+      <ul>
+        <li><strong>Economy and home front:</strong> taxes, budgets, approval, elections and coups.</li>
+        <li><strong>Science and space:</strong> research projects, spaceports and satellites.</li>
+        <li><strong>Military:</strong> posture, DEFCON, interventions and peacekeeping.</li>
+        <li><strong>Diplomacy:</strong> aid, trade, sanctions, summits and covert operations.</li>
+        <li><strong>Crises:</strong> strikes, spy scandals, pandemics and more, each with a deadline.</li>
+      </ul>
+
+      <h2>Play it</h2>
+      <p>You need Windows and PowerShell 7.2 or later.</p>
+      <pre tabindex="0"><code>git clone https://github.com/SWight-UK/ALongPeace.git
+Set-Location .\ALongPeace
+Import-Module .\ALongPeace.psd1
+Start-ALongPeace</code></pre>
+      <p>Press <strong>Space</strong> to pause and resume, and <strong>1</strong>, <strong>2</strong> or <strong>3</strong> to set the speed.</p>
+    </main>
+
+    <footer class="site-footer">
+      <span>© 2026 SWight-UK</span>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+  </body>
+</html>
